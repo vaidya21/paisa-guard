@@ -1,0 +1,13 @@
+{
+    "train_rows": 6166019,
+    "test_rows": 196601,
+    "train_fraud_rate_pct": 0.0984,
+    "test_fraud_rate_pct": 1.0926,
+    "train_avg_amount": 180169.85,
+    "test_avg_amount": 170203.75,
+    "psi_amount": 0.0055,
+    "psi_oldbalanceOrg": 0.0124,
+    "psi_hour_of_day": 0.1892,
+    "retrain_alert": true,
+    "alert_reason": "Severe drift detected! Fraud rate jumped from 0.0984% to 1.0926% (11.1x increase) and max PSI = 0.0124."
+}
