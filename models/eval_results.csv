@@ -1,0 +1,5 @@
+Model,PR-AUC,Recall @ 1% FPR
+Baseline 1: Rule-Based,0.0314,0.0
+Main Model: Random Forest,0.9039,0.9376
+Ablation: With Balance Ratio,0.9999,1.0
+TRAP: Leaky newbalanceOrig,0.9168,0.953
